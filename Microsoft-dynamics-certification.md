@@ -1,0 +1,6 @@
+According to data from our latest Microsoft Dynamics Salary Survey, if you’re a junior-level  CRM Technical Consultant in the United States, you can expect a take-home pay of around $95,000 a year.
+Mid-level and senior-level CRM Technical Consultants earn, on average, $122,000 and $135,000 respectively. Those working on a contractor basis can command a rate of between $75 and $130 per hour. 
+Key Functional Modules in Microsoft CRM
+Sales: Sell more, faster with Microsoft Dynamics Dynamics CRM
+Buying decisions are often made before you can even engage. To win, sales must adapt quickly. By using solutions that are familiar, intuitive, and easy to adopt, your sales team can be more effective in the office or on the go. With Microsoft Dynamics CRM Online, they have exceptional access to social data for lead generation and relationship management to make every customer conversation more relevant, valuable, and productive.
+Contact us today! For More Information Visit Our Website: https://tscer.org/upcoming-courses/microsoft-dynamics-certification/
